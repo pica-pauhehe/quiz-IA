@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Tech Quiz</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="background-effects"></div>
+    
+    <div class="quiz-container">
+        <header>
+            <h1><span class="tech-text">AI</span> QUIZ MATRIX</h1>
+            <p>Teste seus conhecimentos sobre Inteligência Artificial</p>
+        </header>
+
+        <main id="quiz-screen">
+            <div class="quiz-header">
+                <span id="question-number">Pergunta 1 de 4</span>
+                <div class="progress-bar">
+                    <div id="progress" class="progress-fill"></div>
+                </div>
+            </div>
+
+            <div class="question-box">
+                <h2 id="question-text">Carregando pergunta...</h2>
+                <div id="answer-buttons" class="btn-grid"></div>
+            </div>
+
+            <div class="controls">
+                <button id="next-btn" class="btn primary-btn hide">Próxima Pergunta</button>
+            </div>
+        </main>
+
+        <div id="result-screen" class="hide">
+            <h2>Missão Concluída!</h2>
+            <div class="score-display">
+                <p>Você acertou</p>
+                <span id="final-score">0</span>
+                <p>de <span id="total-questions">0</span> perguntas</p>
+            </div>
+            <button id="restart-btn" class="btn primary-btn">Tentar Novamente</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
